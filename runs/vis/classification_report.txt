@@ -1,0 +1,11 @@
+Test loss: 0.4522, Test acc: 0.9167
+
+              precision    recall  f1-score   support
+
+   black_rot     0.8095    1.0000    0.8947        17
+  cedar_rust     1.0000    1.0000    1.0000        16
+        scab     1.0000    0.7333    0.8462        15
+
+    accuracy                         0.9167        48
+   macro avg     0.9365    0.9111    0.9136        48
+weighted avg     0.9325    0.9167    0.9146        48
